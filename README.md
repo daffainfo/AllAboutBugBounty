@@ -71,6 +71,7 @@ These are my bug bounty notes that I have gathered from various sources, you can
 - [Github Dorks](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Github%20Dorks.md)
 - [Google Dorks](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Google%20Dorks.md)
 - [Shodan Dorks](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Reconnaissance/Shodan%20Dorks.md)
+- [CISA KEV and NVD CVE MCP](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Free remote MCP server for checking CISA Known Exploited Vulnerabilities and NVD CVE scores without API keys.
 
 ## To-Do-List
 - [ ] Tidy up the reconnaisance folder
